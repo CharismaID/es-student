@@ -1,0 +1,40 @@
+задание: 4.1.5
+проект: 411-i2c-spi
+устройство: 2e8a:000a
+серийный номер: SIM-PICO-0001
+порт: /dev/ttyACM0
+начало: 2026-12-11T12:02:30
+   0.015 --> help
+   0.023 <-- help             list of commands
+   0.035 <-- i2c_write_reg    <address> <register> <value>
+   0.047 <-- i2c_read_reg     <address> <register>
+   0.059 <-- spi_write        <cs> <command> <value>
+   0.071 <-- spi_read         <cs> <command> [pause_us]
+   0.083 --> spi_read 0x01 0x8a
+   0.091 <-- error: usage spi_read <cs> <command> [pause_us]
+   0.103 --> i2c_read_reg 0x76 0xD0
+   0.111 <-- i2c: addr 0x76 reg 0xD0 value 0x60
+   0.123 --> i2c_read_reg 0x43 0x01
+   0.131 <-- error: i2c transfer
+   0.143 --> spi_write 0x01 0x00 0x65
+   0.151 <-- spi: cs 0x01 command 0x00 sent 0x65
+   0.163 --> i2c_read_reg 0x42 0x01
+   0.171 <-- i2c: addr 0x42 reg 0x01 value 0x01
+   0.183 --> i2c_write_reg 0x42 0x01 0x00
+   0.191 <-- i2c: addr 0x42 reg 0x01 sent 0x00
+   0.203 --> spi_read 0x01 0x81 0x64
+   0.211 <-- spi: cs 0x01 command 0x81 value 0x00
+   0.223 --> i2c_write_reg 0x42 0x00 0x65
+   0.231 <-- i2c: addr 0x42 reg 0x00 sent 0x65
+   0.243 --> spi_read 0x01 0x81 0x64
+   0.251 <-- spi: cs 0x01 command 0x81 value 0x01
+   0.263 --> spi_write 0x01 0x01 0x02
+   0.271 <-- spi: cs 0x01 command 0x01 sent 0x02
+   0.283 --> i2c_read_reg 0x42 0x01
+   0.291 <-- i2c: addr 0x42 reg 0x01 value 0x01
+   0.303 --> i2c_read_reg 0x42 0x00
+   0.311 <-- i2c: addr 0x42 reg 0x00 value 0xFF
+   0.323 --> spi_write 0x01 0x00 0x64
+   0.331 <-- spi: cs 0x01 command 0x00 sent 0x64
+   0.343 --> i2c_read_reg 0x42 0x01
+   0.351 <-- i2c: addr 0x42 reg 0x01 value 0x00
