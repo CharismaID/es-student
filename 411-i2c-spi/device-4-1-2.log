@@ -2,14 +2,15 @@
 режим SPI: BME280
 проект: 411-i2c-spi
 устройство: 2e8a:000a
-серийный номер: SIM-PICO-0001
+серийный номер: 50543165410C5F9C
 порт: /dev/ttyACM0
-начало: 2026-12-11T12:02:30
-   0.015 --> help
-   0.023 <-- help             list of commands
-   0.035 <-- i2c_write_reg    <address> <register> <value>
-   0.047 <-- i2c_read_reg     <address> <register>
-   0.059 <-- spi_write        <cs> <command> <value>
-   0.071 <-- spi_read         <cs> <command> [pause_us]
-   0.083 --> spi_read 0x00 0xD0
-   0.091 <-- spi: cs 0x00 command 0xD0 value 0x60
+начало: 2026-12-11T12:12:26
+   0.000 --> help
+   0.130 <-- help             list of commands
+   0.145 <-- i2c_write_reg    <address> <register> <value>
+   0.160 <-- i2c_read_reg     <address> <register>
+   0.175 <-- spi_write        <cs> <command> <value>
+   0.190 <-- spi_read         <cs> <command> [pause_us]
+   0.205 --> spi_read 0x00 0xD0
+   0.335 <-- spi: cs 0x00 command 0xD0 value 0x60
+итог: отправлено команд 2, принято строк 6
