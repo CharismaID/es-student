@@ -1,8 +1,0 @@
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/CMakeFiles/test-bme280.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/CMakeFiles/test.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/CMakeFiles/edit_cache.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/CMakeFiles/rebuild_cache.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/bme280-driver/CMakeFiles/bme280_driver.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/bme280-driver/CMakeFiles/test.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/bme280-driver/CMakeFiles/edit_cache.dir
-/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/bme280-driver/CMakeFiles/rebuild_cache.dir

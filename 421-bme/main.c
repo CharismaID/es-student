@@ -1,19 +1,22 @@
-#include "platform/platform.h"
+#include "api/api.h"
 #include "logic/logic.h"
+#include "platform/platform.h"
+#include "stdio-text-protocol/stdio-text-protocol.h"
 
-/* TODO(4.2): прошивка не собирается без шаблона модуля 2.
-   Подключите заголовки из 231-firmware-template и libs/stdio-text-protocol,
-   которые дают stdio_text_protocol_handle() и api_handle(). См. п4.2.1 шаг 2
-   и п4.1.1 шаг 4 учебника. Пока их нет, суперцикл ниже помечен TODO. */
+#include <stddef.h>
 
 int main(void)
 {
     platform_init();
+    stdio_text_protocol_init();
 
-    for (;;)
+    while (1)
     {
-        /* TODO: stdio_text_protocol_handle(); */
-        /* TODO: api_handle(); */
+        const command_t *command = stdio_text_protocol_handle();
+        if (command != NULL)
+        {
+            api_handle(command);
+        }
         logic_handle();
     }
 }

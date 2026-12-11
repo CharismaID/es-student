@@ -7,11 +7,6 @@ pico_sdk_init()
 
 add_compile_options(-Wall)
 add_compile_definitions(PICO_STDIO_USB_STDOUT_TIMEOUT_US=10000)
-
-# TODO(4.2): библиотеки протокола и драйвера подключаются по отдельности.
-# libs/stdio-text-protocol отсутствует в репозитории — её нужно взять из
-# шаблона модуля 2 (231-firmware-template). Пока её нет, сборка прошивки
-# (но не host-тестов драйвера) невозможна.
 add_subdirectory(../libs/stdio-text-protocol stdio-text-protocol)
 add_subdirectory(../libs/bme280-driver bme280-driver)
 
@@ -19,8 +14,6 @@ add_library(platform STATIC platform/platform.c)
 target_include_directories(platform PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(platform PRIVATE hardware_i2c pico_stdlib)
 
-# TODO(4.2): logic/api/api.c и заголовки api.h / api-commands.h копируются
-# из 231-firmware-template/logic/api. api-callbacks.c создаётся зановок.
 add_library(logic STATIC logic/api/api.c logic/api/api-callbacks.c)
 target_include_directories(logic PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/logic)
 target_link_libraries(logic PUBLIC stdio_text_protocol PRIVATE platform bme280_driver)

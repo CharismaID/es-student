@@ -6,15 +6,22 @@
 #include <stdio.h>
 #include <string.h>
 
-enum { I2C_TIMEOUT_US = 30000 };
+enum
+{
+    BUS_BAUD = 100000,
+    I2C_TIMEOUT_US = 30000,
+};
 
 /* I²C0: SDA = GP8, SCL = GP9, 100 кГц (ТЗ 4.2, раздел 5). */
 void platform_init(void)
 {
     stdio_init_all();
-    i2c_init(i2c0, 100 * 1000);
-    gpio_set_function(8, GPIO_FUNC_I2C);
-    gpio_set_function(9, GPIO_FUNC_I2C);
+
+    i2c_init(i2c0, BUS_BAUD);
+    gpio_disable_pulls(8);
+    gpio_set_function(8, GPIO_FUNC_I2C);   // SDA
+    gpio_disable_pulls(9);
+    gpio_set_function(9, GPIO_FUNC_I2C);   // SCL
 }
 
 bool platform_bme_read(void *interface, uint8_t reg, uint8_t *buffer, size_t length)
