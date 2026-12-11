@@ -1,0 +1,184 @@
+Start testing: Dec 11 10:12 EST
+----------------------------------------------------------
+1/12 Testing: bme280-stage-1-init
+1/12 Test: bme280-stage-1-init
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-1-init"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-1-init" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-1-init" end time: Dec 11 10:12 EST
+"bme280-stage-1-init" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/12 Testing: bme280-stage-1-init-wrong-device
+2/12 Test: bme280-stage-1-init-wrong-device
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-1-init-wrong-device"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-1-init-wrong-device" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-1-init-wrong-device" end time: Dec 11 10:12 EST
+"bme280-stage-1-init-wrong-device" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/12 Testing: bme280-stage-1-check-id
+3/12 Test: bme280-stage-1-check-id
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-1-check-id"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-1-check-id" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-1-check-id" end time: Dec 11 10:12 EST
+"bme280-stage-1-check-id" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/12 Testing: bme280-stage-1-read-id
+4/12 Test: bme280-stage-1-read-id
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-1-read-id"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-1-read-id" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-1-read-id" end time: Dec 11 10:12 EST
+"bme280-stage-1-read-id" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/12 Testing: bme280-stage-1-read-before-init
+5/12 Test: bme280-stage-1-read-before-init
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-1-read-before-init"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-1-read-before-init" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-1-read-before-init" end time: Dec 11 10:12 EST
+"bme280-stage-1-read-before-init" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/12 Testing: bme280-stage-2-write-reg
+6/12 Test: bme280-stage-2-write-reg
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-2-write-reg"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-2-write-reg" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-2-write-reg" end time: Dec 11 10:12 EST
+"bme280-stage-2-write-reg" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/12 Testing: bme280-stage-2-raw-fresh
+7/12 Test: bme280-stage-2-raw-fresh
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-2-raw-fresh"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-2-raw-fresh" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-2-raw-fresh" end time: Dec 11 10:12 EST
+"bme280-stage-2-raw-fresh" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/12 Testing: bme280-stage-2-raw-io-error
+8/12 Test: bme280-stage-2-raw-io-error
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-2-raw-io-error"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-2-raw-io-error" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-2-raw-io-error" end time: Dec 11 10:12 EST
+"bme280-stage-2-raw-io-error" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/12 Testing: bme280-stage-2-raw-timeout-recovery
+9/12 Test: bme280-stage-2-raw-timeout-recovery
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-2-raw-timeout-recovery"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-2-raw-timeout-recovery" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-2-raw-timeout-recovery" end time: Dec 11 10:12 EST
+"bme280-stage-2-raw-timeout-recovery" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/12 Testing: bme280-stage-3-init-calibration
+10/12 Test: bme280-stage-3-init-calibration
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-3-init-calibration"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-3-init-calibration" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-3-init-calibration" end time: Dec 11 10:12 EST
+"bme280-stage-3-init-calibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/12 Testing: bme280-stage-3-measure-compensation
+11/12 Test: bme280-stage-3-measure-compensation
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-3-measure-compensation"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-3-measure-compensation" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+T=2508 P=100653 H=32504
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-3-measure-compensation" end time: Dec 11 10:12 EST
+"bme280-stage-3-measure-compensation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/12 Testing: bme280-stage-3-measure-io-error
+12/12 Test: bme280-stage-3-measure-io-error
+Command: "/home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests/test-bme280" "stage-3-measure-io-error"
+Directory: /home/amadeus/Рабочий стол/MFTI/es-student/421-bme/build/host-tests
+"bme280-stage-3-measure-io-error" start time: Dec 11 10:12 EST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280-stage-3-measure-io-error" end time: Dec 11 10:12 EST
+"bme280-stage-3-measure-io-error" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 11 10:12 EST

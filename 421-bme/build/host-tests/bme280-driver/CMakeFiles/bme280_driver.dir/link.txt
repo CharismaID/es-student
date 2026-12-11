@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbme280_driver.a "CMakeFiles/bme280_driver.dir/bme280-driver.c.o"
+/usr/bin/ranlib libbme280_driver.a

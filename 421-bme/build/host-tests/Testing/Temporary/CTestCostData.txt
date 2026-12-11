@@ -1,0 +1,13 @@
+bme280-stage-1-init 3 0.000771121
+bme280-stage-1-init-wrong-device 3 0.000356738
+bme280-stage-1-check-id 3 0.000346401
+bme280-stage-1-read-id 3 0.00034554
+bme280-stage-1-read-before-init 3 0.00035469
+bme280-stage-2-write-reg 3 0.000379996
+bme280-stage-2-raw-fresh 3 0.000511605
+bme280-stage-2-raw-io-error 3 0.0003647
+bme280-stage-2-raw-timeout-recovery 3 0.000362326
+bme280-stage-3-init-calibration 3 0.000631224
+bme280-stage-3-measure-compensation 4 0.000511919
+bme280-stage-3-measure-io-error 3 0.000389728
+---
