@@ -1,0 +1,47 @@
+задание: 4.3.3
+проект: 431-display
+устройство: 2e8a:000a
+серийный номер: 50543165410C5F9C
+порт: /dev/ttyACM0
+начало: 2026-12-11T12:48:41
+   0.010 --> disp_test_bus
+   0.020 <-- OK MADCTL 0x48 0xA8 RESTORED
+   0.035 --> disp_size
+   0.045 <-- OK 240 320
+   0.060 --> disp_screen 0xFFEEDD
+   0.070 <-- OK
+   0.085 --> disp_px 0 0 0xFF0000
+   0.095 <-- OK
+   0.110 --> disp_px 239 319 0xFF0000
+   0.120 <-- OK
+   0.135 --> disp_line 0 0 5 4 0xFF0000
+   0.145 <-- OK
+   0.160 --> disp_rect 0 0 240 320 0x0000FF
+   0.170 <-- OK
+   0.185 --> disp_rect 239 318 1 2 0x0000FF
+   0.195 <-- OK
+   0.210 --> disp_frect 6 3 4 2 0x00ff00
+   0.220 <-- OK
+   0.235 --> disp_px 240 0 0x000000
+   0.245 <-- ERR_DISPLAY
+   0.260 --> disp_px 0 320 0x000000
+   0.270 <-- ERR_DISPLAY
+   0.285 --> disp_line 0 0 240 4 0xFF0000
+   0.295 <-- ERR_DISPLAY
+   0.310 --> disp_rect 239 319 2 1 0x000000
+   0.320 <-- ERR_DISPLAY
+   0.335 --> disp_frect 0 0 0 2 0x000000
+   0.345 <-- ERR_DISPLAY
+   0.360 --> disp_frect 65535 0 2 1 0x000000
+   0.370 <-- ERR_DISPLAY
+   0.385 --> disp_px -1 0 0x000000
+   0.395 <-- ERR_ARGS
+   0.410 --> disp_px 65536 0 0x000000
+   0.420 <-- ERR_ARGS
+   0.435 --> disp_px 0 0 FFEEDD
+   0.445 <-- ERR_ARGS
+   0.460 --> disp_px 0 0 0xFFEEDD1
+   0.470 <-- ERR_ARGS
+   0.485 --> disp_rect 0 0 2 2
+   0.495 <-- ERR_ARGS
+   0.510 Проверка 4.3.3 пройдена
