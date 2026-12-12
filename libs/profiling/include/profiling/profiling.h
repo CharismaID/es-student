@@ -8,8 +8,9 @@
 #define PROFILING_ENABLED 1
 #endif
 
-// Число секундомеров прибора: loop, command, led, button, pi
-#define PROFILING_STOPWATCH_COUNT 5
+// Число ячеек секундомеров: базовых пять (loop, command, led, button, pi),
+// проекты модуля 3 добавляют свои задачи (telemetry и др.)
+#define PROFILING_STOPWATCH_COUNT 7
 
 // Сумма замеров одного секундомера хранится в 32 битах: это дешевле,
 // и сумма переполнится только через 71 минуту работы секундомера.

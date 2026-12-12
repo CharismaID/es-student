@@ -48,13 +48,13 @@ static void cmd_info(const command_t *cmd)
 {
     (void)cmd;
     device_info_t info;
-    device_get_info(&info, FIRMWARE_PROJECT, FIRMWARE_VERSION, FIRMWARE_REPO);
+    device_get_info(&info);
     
     // ПОРЯДОК СТРОГО ПО ПРИЛОЖЕНИЮ Б:
     printf("name: %s\n", FIRMWARE_NAME); // <--- ДОБАВЛЕНО ИМЯ ПРОШИВКИ
-    printf("version: %s\n", info.version);
-    printf("project: %s\n", info.project);
-    printf("repo: %s\n", info.repo);
+    printf("version: %s\n", FIRMWARE_VERSION);
+    printf("project: %s\n", FIRMWARE_PROJECT);
+    printf("repo: %s\n", FIRMWARE_REPO);
     printf("board: %s\n", info.board);
     printf("serial: %s\n", info.serial);
     printf("chip: manufacturer 0x%03x, part 0x%04x, revision %u\n", 
@@ -130,7 +130,7 @@ static void cmd_profiling(const command_t *cmd)
     (void)cmd;
 #if PROFILING_ENABLED
     printf("profiling\n");
-    for (uint32_t i = 0; i < PROFILING_MAX_STOPWATCHES; i++) {
+    for (uint32_t i = 0; i < PROFILING_STOPWATCH_COUNT; i++) {
         profiling_result_t res;
         if (profiling_get(i, &res)) {
             // <--- СТРОГИЙ ФОРМАТ: mean с двумя знаками после запятой

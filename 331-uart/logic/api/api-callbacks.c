@@ -48,12 +48,12 @@ static void cmd_info(const command_t *cmd)
 {
     (void)cmd;
     device_info_t info;
-    device_get_info(&info, FIRMWARE_PROJECT, FIRMWARE_VERSION, FIRMWARE_REPO);
+    device_get_info(&info);
     
     printf("name: %s\n", FIRMWARE_NAME);
-    printf("version: %s\n", info.version);
-    printf("project: %s\n", info.project);
-    printf("repo: %s\n", info.repo);
+    printf("version: %s\n", FIRMWARE_VERSION);
+    printf("project: %s\n", FIRMWARE_PROJECT);
+    printf("repo: %s\n", FIRMWARE_REPO);
     printf("board: %s\n", info.board);
     printf("serial: %s\n", info.serial);
     printf("chip: manufacturer 0x%03x, part 0x%04x, revision %u\n", 

@@ -19,7 +19,6 @@ int main()
     button_task_init(led_task_next_state);
     pi_task_init();
     stdio_text_protocol_init();
-    profiling_init();
     telemetry_task_init(api_print_telemetry);
     
     profiling_stopwatch_init(STOPWATCH_LOOP, "loop");
