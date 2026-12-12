@@ -2,36 +2,49 @@
 проект: 311-adc
 устройство: 2e8a:000a
 серийный номер: 50543165410C5F9C
-порт: COM11
-начало: 2026-11-01T15:54:43
+порт: /dev/ttyACM0
+начало: 2026-11-16T23:05:53
    0.000 -->
-   0.500 --> help
-   0.562 <-- help
-   0.562 <-- commands: help info uptime get_temp get_voltage
-   0.562 <-- use: <command>\r
-   0.562 --> info
-   1.062 <-- info
-   1.062 <-- name: es-adc
-   1.062 <-- version: 1.0.0
-   1.062 <-- project: 311-adc
-   1.062 <-- repo: https://github.com/CharismaID/es-student
-   1.062 <-- board: pico
-   1.062 <-- serial: 50543165410C5F9C
-   1.062 <-- chip: manufacturer 0x927, part 0x0002, revision 2
-   1.062 <-- pico-sdk: 2.3.0
-   1.562 --> uptime
-   1.609 <-- uptime
-   1.609 <-- uptime: 12345 ms
-   2.094 --> get_temp
-   2.141 <-- get_temp
-   2.141 <-- temp: 22.5 C
-   3.125 --> get_temp
-   3.187 <-- get_temp
-   3.187 <-- temp: 23.9 C
-   4.172 --> get_temp
-   4.219 <-- get_temp
-   4.219 <-- temp: 23.9 C
-   5.187 --> get_voltage
-   5.250 <-- get_voltage
-   5.250 <-- voltage: 0.620 V
-итог: отправлено кадров 8, принято строк 21
+   0.501 --> help
+   0.502 <-- help
+   0.503 <-- help             list of commands
+   0.503 <-- charge_on        charge RC circuit
+   0.503 <-- charge_off       discharge RC circuit
+   0.503 <-- tm_start         start telemetry: tm_start [<period_ms>]
+   0.503 <-- tm_stop          stop telemetry
+   0.503 <-- get_temp         chip temperature, degrees Celsius
+   0.503 <-- get_voltage      voltage on GP26, ADC input 0
+   0.503 <-- info             device passport
+   0.503 <-- uptime           time since reset
+   0.503 <-- led_enable       turn led on
+   0.503 <-- led_disable      turn led off
+   0.503 <-- led_blink        blink led
+   0.553 <-- led_period       set blink period: led_period <period_ms>
+   0.553 <-- button           button state and press count
+   0.553 <-- pi_start         start pi calculation: pi_start [<terms>]
+   0.553 <-- pi               pi calculation result or state
+   0.553 <-- profiling        profiling results
+   0.553 <-- profiling_reset  reset profiling results
+   1.506 --> info
+   1.556 <-- info
+   1.556 <-- name: es-adc
+   1.556 <-- version: 1.0.0
+   1.556 <-- project: 311-adc
+   1.556 <-- repo: https://github.com/CharismaID/es-student
+   1.556 <-- board: pico
+   1.556 <-- serial: 50543165410C5F9C
+   1.556 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.556 <-- pico-sdk: 2.3.0
+   2.509 --> get_temp
+   2.559 <-- get_temp
+   2.559 <-- temp: 33.7 C
+   3.511 --> get_temp
+   3.561 <-- get_temp
+   3.562 <-- temp: 35.1 C
+   4.516 --> get_temp
+   4.566 <-- get_temp
+   4.566 <-- temp: 35.1 C
+   5.520 --> get_voltage
+   5.570 <-- get_voltage
+   5.570 <-- voltage: 0.591 V
+итог: отправлено кадров 7, принято строк 36
