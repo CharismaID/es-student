@@ -1,7 +1,7 @@
 задание: 3.2.1
 проект: 321-audio-recorder
 устройство: 2e8a:000a
-серийный номер: 53032847491E7A9C
+серийный номер: 50543165410C5F9C
 порт: COM11
 начало: 2026-11-07T02:24:22
    0.000 --> 
@@ -32,9 +32,9 @@
    1.594 <-- name: es-recorder
    1.594 <-- version: 1.0.0
    1.594 <-- project: 321-audio-recorder
-   1.594 <-- repo: https://github.com/Dimonchec/es-student
+   1.594 <-- repo: https://github.com/CharismaID/es-student
    1.594 <-- board: pico
-   1.594 <-- serial: 53032847491E7A9C
+   1.594 <-- serial: 50543165410C5F9C
    1.594 <-- chip: manufacturer 0x927, part 0x0002, revision 2
    1.594 <-- pico-sdk: 2.3.0
    2.562 --> timer_blink_start 250
@@ -51,9 +51,9 @@
    5.719 <-- name: es-recorder
    5.719 <-- version: 1.0.0
    5.719 <-- project: 321-audio-recorder
-   5.719 <-- repo: https://github.com/Dimonchec/es-student
+   5.719 <-- repo: https://github.com/CharismaID/es-student
    5.719 <-- board: pico
-   5.719 <-- serial: 53032847491E7A9C
+   5.719 <-- serial: 50543165410C5F9C
    5.719 <-- chip: manufacturer 0x927, part 0x0002, revision 2
    5.719 <-- pico-sdk: 2.3.0
    6.672 --> pi

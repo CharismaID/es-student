@@ -1,7 +1,7 @@
 задание: 3.1.3
 проект: 311-adc
 устройство: 2e8a:000a
-серийный номер: 53032847491E7A9C
+серийный номер: 50543165410C5F9C
 порт: COM11
 начало: 2026-11-01T19:18:25
    0.000 --> 
@@ -28,9 +28,9 @@
    1.578 <-- name: es-adc
    1.578 <-- version: 1.0.0
    1.578 <-- project: 311-adc
-   1.578 <-- repo: https://github.com/Dimonchec/es-student
+   1.578 <-- repo: https://github.com/CharismaID/es-student
    1.578 <-- board: pico
-   1.578 <-- serial: 53032847491E7A9C
+   1.578 <-- serial: 50543165410C5F9C
    1.578 <-- chip: manufacturer 0x927, part 0x0002, revision 2
    1.578 <-- pico-sdk: 2.3.0
    2.516 --> tm_start 50

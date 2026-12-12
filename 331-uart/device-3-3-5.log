@@ -1,7 +1,7 @@
 задание: 3.3.5
 проект: 331-uart
 устройство: 2e8a:000a
-серийный номер: 53032847491E7A9C
+серийный номер: 50543165410C5F9C
 порт: COM11
 начало: 2026-12-05T22:47:32
    0.000 --> 
@@ -31,9 +31,9 @@
    1.609 <-- name: es-led-module
    1.609 <-- version: 1.2.0
    1.609 <-- project: 331-uart
-   1.609 <-- repo: https://github.com/Dimonchec/es-student
+   1.609 <-- repo: https://github.com/CharismaID/es-student
    1.609 <-- board: pico
-   1.609 <-- serial: 53032847491E7A9C
+   1.609 <-- serial: 50543165410C5F9C
    1.609 <-- chip: manufacturer 0x927, part 0x0002, revision 2
    1.609 <-- pico-sdk: 2.3.0
    2.578 --> loop pins

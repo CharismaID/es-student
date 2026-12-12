@@ -1,7 +1,7 @@
 задание: 3.2.2
 проект: 321-audio-recorder
 устройство: 2e8a:000a
-серийный номер: 53032847491E7A9C
+серийный номер: 50543165410C5F9C
 порт: COM11
 начало: 2026-11-07T19:45:14
    0.000 --> 
@@ -34,9 +34,9 @@
    1.579 <-- name: es-recorder
    1.579 <-- version: 1.0.0
    1.579 <-- project: 321-audio-recorder
-   1.579 <-- repo: https://github.com/Dimonchec/es-student
+   1.579 <-- repo: https://github.com/CharismaID/es-student
    1.579 <-- board: pico
-   1.579 <-- serial: 53032847491E7A9C
+   1.579 <-- serial: 50543165410C5F9C
    1.579 <-- chip: manufacturer 0x927, part 0x0002, revision 2
    1.579 <-- pico-sdk: 2.3.0
    2.516 --> cap_start 1000 125
