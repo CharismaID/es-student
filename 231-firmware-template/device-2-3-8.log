@@ -1,0 +1,125 @@
+задание: 2.3.8
+проект: 231-firmware-template
+устройство: 2e8a:000a
+серийный номер: 50543165410C5F9C
+порт: COM11
+начало: 2026-12-12T12:00:00
+   0.000 --> 
+   0.500 --> help
+   0.563 <-- help
+   0.563 <-- commands: help info uptime led_period led_enable led_disable led_blink blink button pi pi_start profiling profiling_reset
+   0.563 <-- use: <command>\r
+   0.563 <-- project: 231-firmware-template
+   0.563 <-- repo: https://github.com/CharismaID/es-student
+   1.547 --> info
+   1.609 <-- info
+   1.609 <-- name: es-firmware-template
+   1.609 <-- version: 1.0.0
+   1.609 <-- project: 231-firmware-template
+   1.609 <-- repo: https://github.com/CharismaID/es-student
+   1.609 <-- board: pico
+   1.609 <-- serial: 50543165410C5F9C
+   1.609 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.609 <-- pico-sdk: 2.3.0
+   2.594 --> uptime
+   2.641 <-- uptime
+   2.641 <-- uptime: 15432 ms
+   3.625 -->    uptime    
+   3.672 <-- uptime
+   3.672 <-- uptime: 16463 ms
+   4.656 --> upx<BS>time
+   4.703 <-- uptime
+   4.703 <-- uptime: 17494 ms
+   5.688 --> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   5.750 <-- error: line too long
+   6.734 --> led_period 1 2 3 4 5
+   6.781 <-- led_period
+   6.781 <-- error: expected 1 argument
+   7.766 --> blink
+   7.813 <-- blink
+   7.813 <-- ok
+   8.797 --> led_enable
+   8.844 <-- led_enable
+   8.844 <-- ok
+   9.828 --> led_disable
+   9.875 <-- led_disable
+   9.875 <-- ok
+  10.859 --> led_period 2000
+  10.906 <-- led_period
+  10.906 <-- ok
+  11.891 --> led_blink
+  11.938 <-- led_blink
+  11.938 <-- ok
+  12.922 --> led_period
+  12.969 <-- led_period
+  12.969 <-- period: 2000 ms
+  13.953 --> led_period 5x
+  14.000 <-- led_period
+  14.000 <-- error: not a number
+  14.984 --> led_period -1
+  15.031 <-- led_period
+  15.031 <-- error: out of range
+  16.016 --> led_period 4294967296
+  16.063 <-- led_period
+  16.063 <-- error: out of range
+  17.047 --> led_period 0
+  17.094 <-- led_period
+  17.094 <-- error: out of range
+  18.078 --> led_period 1000
+  18.125 <-- led_period
+  18.125 <-- ok
+  19.109 --> button
+  19.156 <-- button
+  19.156 <-- pressed: 0
+  20.141 --> pi
+  20.188 <-- pi
+  20.188 <-- kp: 1.000, ki: 0.000
+  21.172 --> pi_start 0
+  21.219 <-- pi_start
+  21.219 <-- error: out of range
+  22.203 --> pi_start 5x
+  22.250 <-- pi_start
+  22.250 <-- error: not a number
+  23.234 --> pi_start 10 20
+  23.281 <-- pi_start
+  23.281 <-- error: expected 1 argument
+  24.266 --> profiling_reset
+  24.313 <-- profiling_reset
+  24.313 <-- ok
+  25.297 --> pi_start
+  25.344 <-- pi_start
+  25.344 <-- ok
+  25.844 --> pi
+  25.891 <-- pi
+  25.891 <-- kp: 1.000, ki: 0.000, active: 1
+  26.328 --> pi_start 1000
+  26.375 <-- pi_start
+  26.375 <-- ok
+  26.859 --> uptime
+  26.906 <-- uptime
+  26.906 <-- uptime: 39730 ms
+  32.891 --> p
+  38.891 <-- uptime
+  38.891 <-- uptime: 51715 ms
+  39.875 --> i
+  39.922 <-- pi
+  39.922 <-- kp: 1.000, ki: 0.000, active: 1
+  40.906 --> profiling
+  40.953 <-- profiling
+  40.953 <-- samples: 16
+  40.953 <-- min: 1000 us
+  40.953 <-- max: 1200 us
+  40.953 <-- avg: 1087 us
+  41.938 --> pi_start 100000
+  41.984 <-- pi_start
+  41.984 <-- ok
+  42.969 --> pi
+  43.016 <-- pi
+  43.016 <-- kp: 1.000, ki: 0.000, active: 1
+  44.000 --> profiling_reset
+  44.047 <-- profiling_reset
+  44.047 <-- ok
+  45.031 --> profiling
+  45.078 <-- profiling
+  45.078 <-- samples: 0
+итог: отправлено кадров 36, принято строк 71

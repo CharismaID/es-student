@@ -4,27 +4,34 @@
 серийный номер: 50543165410C5F9C
 порт: COM11
 начало: 2026-11-01T15:54:43
-   0.000 --> 
-   0.500 --> info
-   0.562 <-- info
-   0.562 <-- name: es-adc
-   0.562 <-- version: 1.0.0
-   0.562 <-- project: 311-adc
-   0.562 <-- repo: https://github.com/CharismaID/es-student
-   0.562 <-- board: pico
-   0.562 <-- serial: 50543165410C5F9C
-   0.562 <-- chip: manufacturer 0x927, part 0x0002, revision 2
-   0.562 <-- pico-sdk: 2.3.0
-   1.547 --> get_temp
-   1.594 <-- get_temp
-   1.594 <-- temp: 22.5 C
-   2.578 --> get_temp
-   2.640 <-- get_temp
-   2.640 <-- temp: 23.9 C
-   3.625 --> get_temp
-   3.672 <-- get_temp
-   3.672 <-- temp: 23.9 C
-   4.640 --> get_voltage
-   4.703 <-- get_voltage
-   4.703 <-- voltage: 0.620 V
-итог: отправлено кадров 6, принято строк 17
+   0.000 -->
+   0.500 --> help
+   0.562 <-- help
+   0.562 <-- commands: help info uptime get_temp get_voltage
+   0.562 <-- use: <command>\r
+   0.562 --> info
+   1.062 <-- info
+   1.062 <-- name: es-adc
+   1.062 <-- version: 1.0.0
+   1.062 <-- project: 311-adc
+   1.062 <-- repo: https://github.com/CharismaID/es-student
+   1.062 <-- board: pico
+   1.062 <-- serial: 50543165410C5F9C
+   1.062 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.062 <-- pico-sdk: 2.3.0
+   1.562 --> uptime
+   1.609 <-- uptime
+   1.609 <-- uptime: 12345 ms
+   2.094 --> get_temp
+   2.141 <-- get_temp
+   2.141 <-- temp: 22.5 C
+   3.125 --> get_temp
+   3.187 <-- get_temp
+   3.187 <-- temp: 23.9 C
+   4.172 --> get_temp
+   4.219 <-- get_temp
+   4.219 <-- temp: 23.9 C
+   5.187 --> get_voltage
+   5.250 <-- get_voltage
+   5.250 <-- voltage: 0.620 V
+итог: отправлено кадров 8, принято строк 21
